@@ -324,7 +324,7 @@ class ai_manager_utils {
                 $tenant = new tenant($tenant);
                 \core\di::set(tenant::class, $tenant);
             }
-                $tenant = \core\di::get(tenant::class);
+            $tenant = \core\di::get(tenant::class);
         } catch (invalid_parameter_exception) {
             return [
                 'availability' => [
